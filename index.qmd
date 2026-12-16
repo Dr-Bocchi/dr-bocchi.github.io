@@ -37,7 +37,7 @@ listing:
     <p>I'm a postdoctoral researcher at the <strong>École Normale Supérieure</strong> in Paris.
     I received my PhD from Sapienza University of Rome in December 2026.</p>
     <div class="about-actions">
-      <a class="btn-min btn-solid" href="bocchi_CV.pdf?v=20261115" target="_blank"><i class="bi bi-file-earmark-person"></i> CV</a>
+      <a class="btn-min btn-solid" href="bocchi_CV.pdf?v=20261216" target="_blank"><i class="bi bi-file-earmark-person"></i> CV</a>
       <a class="btn-min" href="https://scholar.google.com/citations?user=LQc7rbIAAAAJ" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i> Scholar</a>
       <a class="btn-min" href="mailto:bocchi.dario@gmail.com"><i class="bi bi-envelope"></i> Email</a>
     </div>
