@@ -1,6 +1,6 @@
-# One entry per talk/poster, newest first. kind: oral | talk | seminar | poster
+# One entry per talk/poster, newest first. kind: oral | talk | seminar | poster | defense
 - when: "Dec 2026"
-  kind: talk
+  kind: defense
   label: "PhD thesis defense"
   title: "Loss Landscape Instabilities and the Emergence of Weight Structure in Neural Network Training"
   event: "Sapienza University of Rome"

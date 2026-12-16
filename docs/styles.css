@@ -475,6 +475,7 @@ h2.sec::after, main.content h2::after {
 .talk-talk .talk-kind    { --c: var(--c-next); }
 .talk-seminar .talk-kind { --c: var(--c-research); }
 .talk-poster .talk-kind  { --c: var(--c-edu); }
+.talk-defense .talk-kind { --c: var(--c-defense); }
 .talk-title { font-weight: 600; line-height: 1.4; margin: .25rem 0 .15rem; }
 .talk-event { font-size: .9rem; color: var(--muted); }
 @media (max-width: 640px) {
