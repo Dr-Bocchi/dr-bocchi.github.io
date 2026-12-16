@@ -1,6 +1,6 @@
 ---
 pagetitle: "Dario Bocchi"
-description: "Statistical physics of learning — PhD in Theoretical Physics at Sapienza, incoming postdoc at ENS Paris."
+description: "Statistical physics of learning — postdoc at ENS Paris, PhD in Theoretical Physics from Sapienza."
 page-layout: article
 image: images/share.png
 image-alt: "Dario Bocchi — dr-bocchi.github.io"
@@ -21,8 +21,8 @@ listing:
   <div class="hero-text">
     <p class="eyebrow">Statistical physics <span class="x">×</span> machine learning</p>
     <h1 class="hero-name">Dario Bocchi</h1>
-    <p class="hero-role">PhD · Sapienza University of Rome<br>
-      <span class="next-dot"></span>Incoming postdoc · ENS Paris</p>
+    <p class="hero-role"><span class="next-dot"></span>Postdoc · ENS Paris<br>
+      PhD · Sapienza University of Rome</p>
   </div>
 </section>
 <script src="assets/eigenflow.js?v=11" defer></script>
@@ -34,8 +34,8 @@ listing:
     <strong>machine learning</strong>. I use tools from the physics of disordered systems and random
     matrix theory to understand how neural networks learn: the geometry of their loss landscapes,
     the dynamics and implicit biases of gradient descent, and the origin of neural scaling laws.</p>
-    <p>I'm completing my PhD at Sapienza University of Rome, and I will soon join the
-    <strong>École Normale Supérieure</strong> in Paris as a postdoctoral researcher.</p>
+    <p>I'm a postdoctoral researcher at the <strong>École Normale Supérieure</strong> in Paris.
+    I received my PhD from Sapienza University of Rome in December 2026.</p>
     <div class="about-actions">
       <a class="btn-min btn-solid" href="bocchi_CV.pdf?v=20261115" target="_blank"><i class="bi bi-file-earmark-person"></i> CV</a>
       <a class="btn-min" href="https://scholar.google.com/citations?user=LQc7rbIAAAAJ" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i> Scholar</a>
@@ -48,7 +48,7 @@ listing:
 
 <ol class="timeline">
   <li class="tl tl-next">
-    <div class="tl-when">Next</div>
+    <div class="tl-when">Current</div>
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">Postdoctoral researcher</div>
@@ -104,6 +104,7 @@ listing:
 <h2 class="sec">News</h2>
 
 <ul class="news">
+  <li><span class="news-when">Dec 2026</span><span>On 10 December I received my <strong>PhD in Theoretical Physics</strong> from Sapienza University of Rome.</span></li>
   <li><span class="news-when">Nov 2026</span><span><a href="https://doi.org/10.1088/2632-2153/aeb5a0" target="_blank" rel="noopener">Escape dynamics and implicit bias of one-pass SGD</a> published in <em>Machine Learning: Science and Technology</em>.</span></li>
   <li><span class="news-when">Oct 2026</span><span>New preprint: <a href="https://arxiv.org/abs/2610.32788" target="_blank" rel="noopener">Generalization properties of the token perceptron</a>, on how the geometry of token embeddings shapes learning.</span></li>
   <li><span class="news-when">Jun 2026</span><span>New preprint: <a href="https://arxiv.org/abs/2606.28486" target="_blank" rel="noopener">Spectral phase transitions and trainability in neural network learning dynamics</a>.</span></li>

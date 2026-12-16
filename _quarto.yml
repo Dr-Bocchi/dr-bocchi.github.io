@@ -12,7 +12,7 @@ project:
 
 website:
   title: "Dario Bocchi"
-  description: "Statistical physics of learning — PhD in Theoretical Physics at Sapienza, incoming postdoc at ENS Paris."
+  description: "Statistical physics of learning — postdoc at ENS Paris, PhD in Theoretical Physics from Sapienza."
   site-url: https://dr-bocchi.github.io/
   favicon: images/perceptron.svg
   image: images/share.png
