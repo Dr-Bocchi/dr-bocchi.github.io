@@ -1,6 +1,6 @@
 ---
 pagetitle: "Dario Bocchi"
-description: "Statistical physics of learning — postdoc at ENS Paris, PhD in Theoretical Physics from Sapienza."
+description: "Statistical physics of learning — postdoc at ENS Paris from February 2027, PhD in Theoretical Physics from Sapienza."
 page-layout: article
 image: images/share.png
 image-alt: "Dario Bocchi — dr-bocchi.github.io"
@@ -21,8 +21,7 @@ listing:
   <div class="hero-text">
     <p class="eyebrow">Statistical physics <span class="x">×</span> machine learning</p>
     <h1 class="hero-name">Dario Bocchi</h1>
-    <p class="hero-role"><span class="next-dot"></span>Postdoc · ENS Paris<br>
-      PhD · Sapienza University of Rome</p>
+    <p class="hero-role"><span class="next-dot"></span>Postdoc · ENS Paris, from Feb 2027</p>
   </div>
 </section>
 <script src="assets/eigenflow.js?v=11" defer></script>
@@ -34,8 +33,8 @@ listing:
     <strong>machine learning</strong>. I use tools from the physics of disordered systems and random
     matrix theory to understand how neural networks learn: the geometry of their loss landscapes,
     the dynamics and implicit biases of gradient descent, and the origin of neural scaling laws.</p>
-    <p>I'm a postdoctoral researcher at the <strong>École Normale Supérieure</strong> in Paris.
-    I received my PhD from Sapienza University of Rome in December 2026.</p>
+    <p>I received my PhD from Sapienza University of Rome in December 2026. From February 2027
+    I'll be a postdoctoral researcher at the <strong>École Normale Supérieure</strong> in Paris.</p>
     <div class="about-actions">
       <a class="btn-min btn-solid" href="bocchi_CV.pdf?v=20261216" target="_blank"><i class="bi bi-file-earmark-person"></i> CV</a>
       <a class="btn-min" href="https://scholar.google.com/citations?user=LQc7rbIAAAAJ" target="_blank" rel="noopener"><i class="bi bi-mortarboard"></i> Scholar</a>
@@ -48,7 +47,7 @@ listing:
 
 <ol class="timeline">
   <li class="tl tl-next">
-    <div class="tl-when">Current</div>
+    <div class="tl-when">From Feb 2027</div>
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">Postdoctoral researcher</div>
