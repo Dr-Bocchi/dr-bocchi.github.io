@@ -47,7 +47,7 @@ listing:
 
 <ol class="timeline">
   <li class="tl tl-next">
-    <div class="tl-when">Next, from Feb</div>
+    <div class="tl-when">Next, <br>from Feb 2027</div>
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">Postdoctoral researcher</div>

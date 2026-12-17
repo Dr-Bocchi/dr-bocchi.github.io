@@ -152,7 +152,8 @@
     - { label: OpenReview, url: "https://openreview.net/forum?id=xDLE5n3x9Y", icon: chat-square-text }
     - { label: arXiv, url: "https://arxiv.org/abs/2510.18435", icon: file-earmark-text }
     - { label: Oral, url: "https://iclr.cc/virtual/2026/oral/10006659", icon: mic }
-    - { label: Poster, url: "https://iclr.cc/virtual/2026/poster/10006658", icon: easel }
+    - { label: Slides, url: "assets/slides/overparametrization-bbp-iclr-2026-oral.pdf", icon: file-slides }
+    - { label: Poster, url: "assets/posters/overparametrization-bbp-iclr-2026.pdf", icon: image }
   abstract: >-
     High-dimensional non-convex loss landscapes play a central role in the theory of Machine Learning. Gaining
     insight into how these landscapes interact with gradient-based optimization methods, even in relatively simple
@@ -192,7 +193,6 @@
     - { label: OpenReview, url: "https://openreview.net/forum?id=qBAV2DEvAC", icon: chat-square-text }
     - { label: arXiv, url: "https://arxiv.org/abs/2505.13230", icon: file-earmark-text }
     - { label: ICLR, url: "https://iclr.cc/virtual/2026/poster/10007275", icon: easel }
-    - { label: Slides, url: "https://iclr.cc/media/iclr-2026/Slides/10007275.pdf", icon: file-slides }
     - { label: Poster, url: "https://iclr.cc/media/PosterPDFs/ICLR%202026/10007275.png", icon: image }
   abstract: >-
     Scaling laws in deep learning — empirical power-law relationships linking model performance to resource growth —

@@ -276,6 +276,7 @@ h2.sec::after, main.content h2::after {
   .tl-when { grid-column: 2; grid-row: 1; text-align: left; padding-top: 0; }
   .tl-body { grid-column: 2; grid-row: 2; }
   .tl-dot { margin-top: .3rem; }
+  .tl-when br { display: none; }
 }
 
 /* reveal on scroll (only when JS is available) */
