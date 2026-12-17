@@ -37,7 +37,8 @@
   title: "BBP transitions in optimization landscapes"
   event: "4th Workshop of the UMI Group “Mathematics for Artificial Intelligence and Machine Learning”"
   place: ""
-  links: []
+  links:
+    - { label: Slides, url: "assets/slides/bbp-transitions-umi-workshop-2026.pdf", icon: file-slides }
 
 - when: "Dec 2025"
   kind: seminar
@@ -46,6 +47,7 @@
   event: "Chimera Group seminar, Sapienza University of Rome"
   place: "Rome, Italy"
   links:
+    - { label: Slides, url: "assets/slides/discontinuous-bbp-chimera-seminar-2025.pdf", icon: file-slides }
     - { label: Paper, url: "https://arxiv.org/abs/2604.27992", icon: file-earmark-text }
 
 - when: "Sep 2025"
