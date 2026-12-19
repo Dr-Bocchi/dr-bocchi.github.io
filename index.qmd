@@ -68,7 +68,7 @@ listing:
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">MSc in Theoretical Physics</div>
-      <div class="tl-org">Sapienza University of Rome</div>
+      <div class="tl-org">Sapienza University of Rome<span class="tl-grade"> · 110/110 with honors</span></div>
       <div class="tl-thesis">Beyond Hopfield models: from structured synthetic datasets to real images</div>
     </div>
   </li>
@@ -77,7 +77,7 @@ listing:
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">BSc in Physics</div>
-      <div class="tl-org">University of Turin</div>
+      <div class="tl-org">University of Turin<span class="tl-grade"> · 110/110 with honors</span></div>
       <div class="tl-thesis">Unsupervised machine learning techniques for cosmic electron selection in Fermi-LAT data</div>
     </div>
   </li>
@@ -86,7 +86,7 @@ listing:
     <div class="tl-dot"></div>
     <div class="tl-body">
       <div class="tl-title">Scientific high school</div>
-      <div class="tl-org">Liceo “Galileo Ferraris”, Turin</div>
+      <div class="tl-org">Liceo “Galileo Ferraris”, Turin<span class="tl-grade"> · 100/100</span></div>
     </div>
   </li>
 </ol>

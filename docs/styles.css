@@ -254,6 +254,7 @@ h2.sec::after, main.content h2::after {
 
 .tl-title { font-weight: 600; line-height: 1.35; }
 .tl-org { color: var(--muted); font-size: .92rem; }
+.tl-grade { white-space: nowrap; }
 .tl-thesis { margin-top: .2rem; font-size: .88rem; font-style: italic; color: var(--muted); line-height: 1.5; max-width: 52ch; }
 .tl-next .tl-title { color: var(--c-next); }
 
